@@ -24,3 +24,8 @@ definimos los parámetros
 Creamos 4 nodos
 
 ![4nodos](https://github.com/antoninocm/pruebas/blob/master/5%20definimos%204%20nodos.png)
+
+#### Paso 6
+Cluster creado
+
+
