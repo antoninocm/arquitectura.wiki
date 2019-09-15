@@ -1,7 +1,7 @@
 <h1>Práctica Modulo Arquitectura Big Data <h1>
 
 <h3>Arquitectura<h3>
-<h4>**Proyecto mejor barrio **<h4>
+<h4>Proyecto mejor barrio<h4>
 <h5>**Estrategia:** Los mejores barrios donde vivir en España. La información obtenida valdrá para crear un mapa de las mayores 5 ciudades de España, ordenadas por zonas en 3 colores de mejor a peor( verde,naranja,rojo) que se subirá a una web.
 
 En el estudio se tendrá en cuenta distintas variables y pesos que generarán un algoritmo que nos dará como resultado alguno de esos colores y su concentración.
