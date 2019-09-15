@@ -22,3 +22,5 @@ definimos los parámetros
 
 #### Paso 5
 Creamos 4 nodos
+
+![4nodos](https://github.com/antoninocm/pruebas/blob/master/5%20definimos%204%20nodos.png)
