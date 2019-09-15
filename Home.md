@@ -2,7 +2,7 @@
 
 <h3>Arquitectura<h3>
 <h4>Proyecto mejor barrio<h4>
-<h5> **Estrategia:** Los mejores barrios donde vivir en España. La información obtenida valdrá para crear un mapa de las mayores 5 ciudades de España, ordenadas por zonas en 3 colores de mejor a peor( verde,naranja,rojo) que se subirá a una web.
+**Estrategia:** Los mejores barrios donde vivir en España. La información obtenida valdrá para crear un mapa de las mayores 5 ciudades de España, ordenadas por zonas en 3 colores de mejor a peor( verde,naranja,rojo) que se subirá a una web.
 
 En el estudio se tendrá en cuenta distintas variables y pesos que generarán un algoritmo que nos dará como resultado alguno de esos colores y su concentración.
 
@@ -10,4 +10,4 @@ En nuestro caso la base de datos de Airbnb será una variable que se tendrá en 
 
 **Arquitectura:** Cloud→ dataset (airbnb.csv, delitos, google map...) → Google Storage. Enviador→ sacamos una tabla con el barrio y el color resultante del algoritmo.
 
-**Operaciones:** Cargar el csv airbnb en cloud actualizar una vez al mes. Generar SQL con la API de google maps, con zonas, servicios y subirlo una vez al mes al cloud. Generar SQL con las estadísticas locales una vez al año se sube al cloud <h5>
+**Operaciones:** Cargar el csv airbnb en cloud actualizar una vez al mes. Generar SQL con la API de google maps, con zonas, servicios y subirlo una vez al mes al cloud. Generar SQL con las estadísticas locales una vez al año se sube al cloud 
