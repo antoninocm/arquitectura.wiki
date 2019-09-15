@@ -1,4 +1,4 @@
-### **Utilizar un proveedor de Cloud para montar un cluster de al menos 3 contenedores configurados correctamente o hacerlo en el cluster local**
+![4 nodos](https://github.com/antoninocm/pruebas/blob/master/5%20definimos%204%20nodos.png)### **Utilizar un proveedor de Cloud para montar un cluster de al menos 3 contenedores configurados correctamente o hacerlo en el cluster local**
 
 #### Paso 1
 Creamos el proyecto en Google cloud
@@ -18,4 +18,6 @@ Ir a la pestaña creamos el cluster
 #### Paso 4
 definimos los parámetros 
 
+#### Paso 5
+Creamos 4 nodos
 ![definimos parametros](https://github.com/antoninocm/pruebas/blob/master/4%20definimos%20caracteristicas%20cluster.png)
