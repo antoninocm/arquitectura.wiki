@@ -9,3 +9,8 @@ Creamos el proyecto en Google cloud
 Ir a la pestaña dataproc
 
 ![ir pestaña dataproc](https://github.com/antoninocm/pruebas/blob/master/2%20dataproc.png)
+
+#### Paso 3
+Ir a la pestaña creamos el cluster
+
+https://github.com/antoninocm/pruebas/blob/master/3%20crear%20cluster.png
