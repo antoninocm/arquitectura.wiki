@@ -3,5 +3,7 @@
 #### Paso 1
 Creamos el proyecto
 
+![creamos proyecto](https://github.com/antoninocm/pruebas/blob/master/crear%20proyecto.png)
+
 
 
