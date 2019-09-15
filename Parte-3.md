@@ -15,3 +15,7 @@ Ir a la pestaña creamos el cluster
 
 ![crear cluster](https://github.com/antoninocm/pruebas/blob/master/3%20crear%20cluster.png)
 
+#### Paso 4
+definimos los parámetros 
+
+![definimos parametros](https://github.com/antoninocm/pruebas/blob/master/4%20definimos%20caracteristicas%20cluster.png)
