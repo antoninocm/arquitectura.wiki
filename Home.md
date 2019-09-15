@@ -12,3 +12,7 @@ En nuestro caso la base de datos de Airbnb será una variable que se tendrá en 
 **Arquitectura:** Cloud→ dataset (airbnb.csv, delitos, google map...) → Google Storage. Enviador→ sacamos una tabla con el barrio y el color resultante del algoritmo.
 
 **Operaciones:** Cargar el csv airbnb en cloud actualizar una vez al mes. Generar SQL con la API de google maps, con zonas, servicios y subirlo una vez al mes al cloud. Generar SQL con las estadísticas locales una vez al año se sube al cloud 
+
+### Cuadro resumen de la arquitectura:
+
+![cuadro arquitectura](https://github.com/antoninocm/arquitectura/blob/master/arquitectura%20big%20data%20mejor%20barrio.jpg)
