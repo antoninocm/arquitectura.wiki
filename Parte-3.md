@@ -12,6 +12,7 @@ Ir a la pestaña dataproc
 
 #### Paso 3
 Ir a la pestaña creamos el cluster
+![crearclster](https://github.com/antoninocm/pruebas/blob/master/3%20crear%20cluster.png)
 
 
 
