@@ -13,7 +13,7 @@ Ir a la pestaña dataproc
 #### Paso 3
 Ir a la pestaña creamos el cluster
 
-![crear cluster](https://github.com/antoninocm/pruebas/blob/master/3%20crear%20cluster.png)
+
 
 #### Paso 4
 definimos los parámetros 
