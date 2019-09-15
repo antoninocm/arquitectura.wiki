@@ -28,4 +28,4 @@ Creamos 4 nodos
 #### Paso 6
 Cluster creado
 
-
+https://github.com/antoninocm/pruebas/blob/master/6%20cluster%20creado.png
