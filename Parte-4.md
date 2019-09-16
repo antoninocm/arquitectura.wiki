@@ -18,5 +18,7 @@ Enviamos la tarea y hecho
 
 ![](https://github.com/antoninocm/pruebas/blob/master/detalle%20tarea%20hecha.png)
 
+![](https://github.com/antoninocm/pruebas/blob/master/tarea%20hecha.png)
+
 
 
