@@ -11,4 +11,6 @@ Subimos el fichero de airbnb
 #### Paso 2
 Definimos la tarea con el wordcount y marcando la ruta al archivo subido
 
+![](https://github.com/antoninocm/pruebas/blob/master/44paremetros%20tarea.png)
+
 
