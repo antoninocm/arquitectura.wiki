@@ -4,6 +4,6 @@
 
 
 #### Paso 1
-Subimos el fichero 
+Subimos el fichero de airbnb
 
-![creamos proyecto](https://github.com/antoninocm/pruebas/blob/master/crear%20proyecto.png)
+![subir fichero](https://github.com/antoninocm/pruebas/blob/master/42subirficheroshecho.png)
