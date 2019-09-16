@@ -7,3 +7,8 @@
 Subimos el fichero de airbnb
 
 ![subir fichero](https://github.com/antoninocm/pruebas/blob/master/42subirficheroshecho.png)
+
+#### Paso 2
+Definimos la tarea
+
+
