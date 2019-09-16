@@ -9,7 +9,7 @@ Subimos el fichero de airbnb
 ![subir fichero](https://github.com/antoninocm/pruebas/blob/master/42subirficheroshecho.png)
 
 #### Paso 2
-Definimos la tarea con el wordcount y marcando la ruta al archivo subido
+Definimos la tarea, con la instrcción wordcount ,marcando la ruta al archivo subido y salida output
 
 ![](https://github.com/antoninocm/pruebas/blob/master/44paremetros%20tarea.png)
 
