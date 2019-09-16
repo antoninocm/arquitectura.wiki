@@ -13,4 +13,5 @@ Definimos la tarea, con la instrcción wordcount ,marcando la ruta al archivo su
 
 ![](https://github.com/antoninocm/pruebas/blob/master/44paremetros%20tarea.png)
 
-
+#### Paso 3
+Tarea hecha
