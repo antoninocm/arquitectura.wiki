@@ -15,6 +15,8 @@ Abrimos la consola en google cloud e introducimos beeline -u jdbc:hive2://localh
 
 #### Paso 3
 Creamos la tabla de airbnb
+
+
 ![](https://github.com/antoninocm/pruebas/blob/master/1.png)
 
 
