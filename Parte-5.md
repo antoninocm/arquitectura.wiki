@@ -1,10 +1,15 @@
-**Subir los archivos extraídos durante la parte 2 al cluster de Hadoop e insertarlos en el HDFS.**
-**Indicar pasos necesarios para realizar esto, dependiendo de la opción elegida en el Sprint 3**
-**Realizar la tarea de procesamiento de datos sobre los datos extraídos utilizando WordCount.**
+
+**Utilizar HIVE/Elastic/Kafka/Mongo para insertar los datos extraídos durante el Sprint 2 y realizar operaciones con los mismos.**
+**Indicar los pasos y las decisiones de diseño respecto a cómo organizar los datos.**
+
 
 
 #### Paso 1
-Subimos el fichero de airbnb
+Creamos regla en el contafuegos para abrir el puerto 10000 de Hive
+Abrimos la consola en google cloud 
+Introducimos beeline -u jdbc:hive2://localhost:10000
+
+
 
 ![subir fichero](https://github.com/antoninocm/pruebas/blob/master/42subirficheroshecho.png)
 
