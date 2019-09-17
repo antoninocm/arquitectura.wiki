@@ -23,5 +23,7 @@ Creamos la tabla de airbnb
 #### Paso 4
 introducimos LOAD DATA INPATH 'ruta al archivo en google cloud' INTO TABLE airbnb
 
+![](https://github.com/antoninocm/pruebas/blob/master/2.png)
+
 
 
