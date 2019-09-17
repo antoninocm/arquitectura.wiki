@@ -6,14 +6,15 @@
 
 #### Paso 1
 Creamos regla en el contafuegos para abrir el puerto 10000 de Hive
-Abrimos la consola en google cloud 
-Introducimos beeline -u jdbc:hive2://localhost:10000
-
-
-
-![subir fichero](https://github.com/antoninocm/pruebas/blob/master/42subirficheroshecho.png)
 
 #### Paso 2
+
+Abrimos la consola en google cloud e introducimos beeline -u jdbc:hive2://localhost:10000
+
+
+
+
+
 Definimos la tarea, con la instrcción wordcount ,marcando la ruta al archivo subido y salida output
 
 ![](https://github.com/antoninocm/pruebas/blob/master/44paremetros%20tarea.png)
