@@ -10,6 +10,7 @@ Creamos regla en el contafuegos para abrir el puerto 10000 de Hive
 #### Paso 2
 
 Abrimos la consola en google cloud e introducimos beeline -u jdbc:hive2://localhost:10000
+![](https://github.com/antoninocm/pruebas/blob/master/4.png)
 
 
 
