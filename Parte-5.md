@@ -15,9 +15,8 @@ Abrimos la consola en google cloud e introducimos beeline -u jdbc:hive2://localh
 
 
 
-Definimos la tarea, con la instrcción wordcount ,marcando la ruta al archivo subido y salida output
 
-![](https://github.com/antoninocm/pruebas/blob/master/44paremetros%20tarea.png)
+
 
 #### Paso 3
 Enviamos la tarea y hecho
