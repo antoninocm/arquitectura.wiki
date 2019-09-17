@@ -25,5 +25,11 @@ introducimos LOAD DATA INPATH 'ruta al archivo en google cloud' INTO TABLE airbn
 
 ![](https://github.com/antoninocm/pruebas/blob/master/2.png)
 
+#### Paso 5
+Tenemos cargada y podemos interactuar como otra base datos relacional.
+
+ 
+
+
 
 
